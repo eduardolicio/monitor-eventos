@@ -28,7 +28,7 @@ jobs:
         run: python monitor.py
         env:
           PAGE_URL: https://www.pensanoevento.com.br/locais/1253/super-chill-bar
-          PAGE_MARKER: Super Chill Bar
+          PAGE_MARKER: Super Chill
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}

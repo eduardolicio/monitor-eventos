@@ -58,7 +58,7 @@ def fetch_events() -> dict[str, str]:
 
     soup = BeautifulSoup(response.content, "html.parser")
 
-    if clean(PAGE_MARKER) not in clean(soup.get_text(" ")):
+    if clean(PAGE_MARKER).casefold() not in clean(soup.get_text(" ")).casefold():
         raise RuntimeError(f'A página não contém "{PAGE_MARKER}". Possível bloqueio.')
 
     return {
